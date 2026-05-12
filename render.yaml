@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: plant-disease-fullstack
+    runtime: docker
+    plan: starter
+    dockerfilePath: ./Dockerfile
+    autoDeploy: true
+    healthCheckPath: /health
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        value: sqlite:////var/data/plant_disease.db
+      - key: UPLOAD_DIR
+        value: /var/data/uploads
+      - key: ENVIRONMENT
+        value: production
+      - key: DEBUG
+        value: "False"
+      - key: HF_HOME
+        value: /var/data/hf
+      - key: TRANSFORMERS_CACHE
+        value: /var/data/hf
+      - key: HUGGINGFACE_HUB_CACHE
+        value: /var/data/hf
+    disk:
+      name: plant-disease-data
+      mountPath: /var/data
+      sizeGB: 2

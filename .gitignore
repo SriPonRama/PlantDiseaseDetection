@@ -1,0 +1,33 @@
+# Node / frontend
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Python / backend
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Local runtime data
+backend/plant_disease.db
+backend/uploads/
+backend/model/*.h5
+backend/model/*.keras
+
+# Environment files
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# OS / editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

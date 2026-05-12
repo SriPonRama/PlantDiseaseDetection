@@ -1,0 +1,112 @@
+[
+  {
+    "disease_name": "Tomato___Late_blight",
+    "name": "Copper Fungicide",
+    "price": 280.0,
+    "image_url": "https://m.media-amazon.com/images/I/61qZ8ZJxZyL._SX300_SY300_QL70_FMwebp_.jpg",
+    "rating": 4.5,
+    "buy_link": "https://www.amazon.in/s?k=copper+fungicide",
+    "stock": 120,
+    "description": "Systemic fungicide effective against late blight. Protects foliage and tubers with fast absorption and long-lasting protection."
+  },
+  {
+    "disease_name": "Tomato___Late_blight",
+    "name": "Mancozeb",
+    "price": 220.0,
+    "image_url": "https://m.media-amazon.com/images/I/61Y+vHGLjPL._SX300_SY300_QL70_FMwebp_.jpg",
+    "rating": 4.3,
+    "buy_link": "https://www.amazon.in/s?k=mancozeb+fungicide",
+    "stock": 150,
+    "description": "Broad-spectrum protection for late blight control."
+  },
+  {
+    "disease_name": "Tomato___Early_blight",
+    "name": "Chlorothalonil",
+    "price": 240.0,
+    "image_url": "https://m.media-amazon.com/images/I/51xQqH8ZKSL._SX300_SY300_QL70_FMwebp_.jpg",
+    "rating": 4.2,
+    "buy_link": "https://www.amazon.in/s?k=chlorothalonil",
+    "stock": 80,
+    "description": "Protectant fungicide for early blight control. Prevents fungal spore germination and protects new tomato leaf growth."
+  },
+  {
+    "disease_name": "Tomato___Early_blight",
+    "name": "Mancozeb",
+    "price": 220.0,
+    "image_url": "https://m.media-amazon.com/images/I/61Y+vHGLjPL._SX300_SY300_QL70_FMwebp_.jpg",
+    "rating": 4.4,
+    "buy_link": "https://www.amazon.in/s?k=mancozeb",
+    "stock": 150,
+    "description": "Preventive fungicide for early blight."
+  },
+  {
+    "disease_name": "Potato___Late_blight",
+    "name": "Metalaxyl + Mancozeb",
+    "price": 350.0,
+    "image_url": "https://m.media-amazon.com/images/I/71KZxVqH8PL._SX300_SY300_QL70_FMwebp_.jpg",
+    "rating": 4.6,
+    "buy_link": "https://www.amazon.in/s?k=metalaxyl+mancozeb",
+    "stock": 50,
+    "description": "Dual-action formula provides contact and systemic protection for tubers during critical potato growth stages."
+  },
+  {
+    "disease_name": "Potato___Early_blight",
+    "name": "Mancozeb",
+    "price": 220.0,
+    "image_url": "https://m.media-amazon.com/images/I/61Y+vHGLjPL._SX300_SY300_QL70_FMwebp_.jpg",
+    "rating": 4.3,
+    "buy_link": "https://www.amazon.in/s?k=mancozeb",
+    "stock": 150,
+    "description": "Standard treatment for potato early blight."
+  },
+  {
+    "disease_name": "Apple___Apple_scab",
+    "name": "Sulfur Fungicide",
+    "price": 150.0,
+    "image_url": "https://m.media-amazon.com/images/I/61xH8ZKSL._SX300_SY300_QL70_FMwebp_.jpg",
+    "rating": 4.1,
+    "buy_link": "https://www.amazon.in/s?k=sulfur+fungicide",
+    "stock": 100,
+    "description": "Effective preventive fungicide for apple scab."
+  },
+  {
+    "disease_name": "Tomato___Bacterial_spot",
+    "name": "Copper Hydroxide",
+    "price": 260.0,
+    "image_url": "https://m.media-amazon.com/images/I/61qZ8ZJxZyL._SX300_SY300_QL70_FMwebp_.jpg",
+    "rating": 4.4,
+    "buy_link": "https://www.amazon.in/s?k=copper+hydroxide",
+    "stock": 90,
+    "description": "Effective bactericide for bacterial spot control."
+  },
+  {
+    "disease_name": "Tomato___Leaf_Mold",
+    "name": "Chlorothalonil",
+    "price": 240.0,
+    "image_url": "https://m.media-amazon.com/images/I/51xQqH8ZKSL._SX300_SY300_QL70_FMwebp_.jpg",
+    "rating": 4.2,
+    "buy_link": "https://www.amazon.in/s?k=chlorothalonil",
+    "stock": 80,
+    "description": "Preventive fungicide for leaf mold."
+  },
+  {
+    "disease_name": "healthy",
+    "name": "Neem Oil",
+    "price": 120.0,
+    "image_url": "https://m.media-amazon.com/images/I/61xPZH8ZKSL._SX300_SY300_QL70_FMwebp_.jpg",
+    "rating": 4.5,
+    "buy_link": "https://www.amazon.in/s?k=neem+oil",
+    "stock": 200,
+    "description": "Preventive maintenance for healthy plants."
+  },
+  {
+    "disease_name": "healthy",
+    "name": "Seaweed Extract",
+    "price": 150.0,
+    "image_url": "https://m.media-amazon.com/images/I/71KZxVqH8PL._SX300_SY300_QL70_FMwebp_.jpg",
+    "rating": 4.3,
+    "buy_link": "https://www.amazon.in/s?k=seaweed+extract",
+    "stock": 180,
+    "description": "Plant health booster for healthy plants."
+  }
+]
