@@ -27,12 +27,7 @@ except Exception:
     AutoModelForImageClassification = None
     HF_AVAILABLE = False
 
-try:
-    import tensorflow as tf
-    TF_AVAILABLE = True
-except Exception:
-    tf = None
-    TF_AVAILABLE = False
+TF_AVAILABLE = False
 
 
 # Plant disease classes (PlantVillage standard dataset - 38 classes)
@@ -120,29 +115,10 @@ class ModelService:
                         print(f"Failed to load {model_name}: {model_error}")
                         continue
 
-            if tf is None:
-                print("TensorFlow not available. Using improved feature-based fallback")
-                self.is_loaded = False
-                self.backend = "fallback"
-                return False
-
-            if not os.path.exists(self.model_path):
-                print(f"Warning: Model not found at {self.model_path}")
-                print("Using improved feature-based fallback")
-                self.is_loaded = False
-                self.backend = "fallback"
-                return False
-
-            # Try loading as SavedModel first
-            if os.path.isdir(self.model_path):
-                self.model = tf.keras.models.load_model(self.model_path)
-            else:
-                self.model = tf.keras.models.load_model(self.model_path)
-
-            self.is_loaded = True
-            self.backend = "tensorflow"
-            print(f"Model loaded successfully from {self.model_path}")
-            return True
+            print("TensorFlow disabled for Render memory usage. Using improved feature-based fallback")
+            self.is_loaded = False
+            self.backend = "fallback"
+            return False
         except Exception as e:
             print(f"Error loading model: {e}")
             self.is_loaded = False
@@ -157,8 +133,6 @@ class ModelService:
         if self.backend == "huggingface" and self.model is not None and self.processor is not None:
             return self._huggingface_predict(image_array)
 
-        if self.backend == "tensorflow" and self.is_loaded and TF_AVAILABLE:
-            return self._tf_predict(image_array)
         return self._advanced_feature_predict(image_array)
 
     def _huggingface_predict(self, image_array: np.ndarray) -> Tuple[str, float, str]:
