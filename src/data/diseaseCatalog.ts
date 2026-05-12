@@ -1,7 +1,7 @@
 import { createMedicineArtwork } from '@/lib/visuals';
 import { PredictionResult, Severity } from '@/types';
 
-type DiseaseEntry = Omit<PredictionResult, 'confidence' | 'imageUrl' | 'createdAt'>;
+type DiseaseEntry = Omit<PredictionResult, 'confidence' | 'imageUrl' | 'createdAt' | 'isHealthy'>;
 
 const commonSymptoms = {
   earlyBlight: ['Dark concentric spots on older leaves', 'Yellowing around leaf lesions', 'Leaves drying from the edges'],
