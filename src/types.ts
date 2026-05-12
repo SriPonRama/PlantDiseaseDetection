@@ -11,6 +11,7 @@ export interface PredictionResult {
   diseaseName: string;
   confidence: number;
   severity: Severity;
+  isHealthy: boolean;
   symptoms: string[];
   treatmentTips: string[];
   medicines: MedicineItem[];
